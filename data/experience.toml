@@ -1,0 +1,35 @@
+# Each entry may define several bullet "variants" (different phrasings of the
+# same role, e.g. for different audiences). Pick which variant is used per
+# entry via config.toml -- [experience_bullets] <key> = "<variant name>".
+# If unset, `default_bullet_variant` below is used.
+
+[[entries]]
+key = "current_role"
+title = "Job Title"
+organization = "Example Company"
+location = "Springfield, ST"
+start = "Jan 2024"
+end = "Present"
+default_bullet_variant = "default"
+
+    [entries.bullets]
+    default = [
+        "One or two sentences describing the role and its impact, written for a general audience.",
+    ]
+    technical = [
+        "A more technical phrasing of the same role, for applications that want domain-specific detail.",
+    ]
+
+[[entries]]
+key = "previous_role"
+title = "Previous Job Title"
+organization = "Another Company"
+location = "Springfield, ST"
+start = "Jan 2022"
+end = "Dec 2023"
+default_bullet_variant = "default"
+
+    [entries.bullets]
+    default = [
+        "Description of the previous role and its key responsibilities or achievements.",
+    ]

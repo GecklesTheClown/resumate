@@ -1,0 +1,25 @@
+# Profile / summary variants. Pick which one is used via config.toml
+# ([profile] variant = "..."); falls back to `active` below if unset.
+#
+# Keeping several variants side by side is the point: write a new
+# `[variants.<name>]` block for each framing you want (research-heavy,
+# industry-heavy, concise, ...) instead of overwriting one paragraph
+# every time you tailor a resume.
+
+active = "default"
+
+[variants.default]
+label = "General-purpose framing"
+text = """
+Example profile summary. Two to four sentences: who you are, what you
+specialise in, and what you're looking for or currently working on. Keep
+each variant self-contained so swapping `[profile] variant` in
+config.toml is enough to change the whole framing.
+"""
+
+[variants.concise]
+label = "Shorter framing"
+text = """
+A shorter version of the same summary, for applications that want a
+tighter profile section.
+"""

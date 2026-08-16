@@ -1,0 +1,19 @@
+# Referee mobile numbers are usually dropped on a sent CV -- name, title,
+# affiliation, and email is the standard format. Toggle with config.toml
+# [references] show_phone = true/false.
+
+[[entries]]
+name = "Dr Example Supervisor"
+title = "Professor of Example Field"
+relation = "Supervisor"
+affiliation = "Department of Example Studies, Example University"
+phone = "555 987 6543"
+email = "example.supervisor@example.edu"
+
+[[entries]]
+name = "Example Manager"
+title = "Engineering Manager"
+relation = "Employer"
+affiliation = "Example Company"
+phone = "555 246 8100"
+email = "example.manager@example.com"

@@ -1,0 +1,9 @@
+[project]
+name = "resumate"
+version = "0.1.0"
+description = "Assembles a LaTeX resume from data/*.toml + config.toml"
+requires-python = ">=3.11"
+dependencies = []
+
+[tool.uv]
+package = false

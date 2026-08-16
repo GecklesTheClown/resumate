@@ -1,0 +1,9 @@
+# Header / contact line. Plain text only -- the build script handles LaTeX escaping.
+
+name = "Jordan Alex Rivers"
+location = "Springfield, ST"
+email = "jordan.rivers@example.com"
+phone = "555 123 4567"
+
+linkedin_label = "jordan-alex-rivers"
+linkedin_url = "https://linkedin.com/in/jordan-alex-rivers"

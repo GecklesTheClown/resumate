@@ -1,0 +1,15 @@
+[[entries]]
+title = "Volunteer Role"
+organization = "Example Organisation"
+date = "2024 -- Present"
+bullets = [
+    "Description of the volunteer role and its impact.",
+]
+
+[[entries]]
+title = "Committee Member"
+organization = "Example Conference"
+date = "2025"
+bullets = [
+    "Description of the contribution.",
+]

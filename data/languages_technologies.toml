@@ -1,0 +1,7 @@
+[coding]
+experienced = ["Python", "R", "SQL"]
+familiar = ["Bash", "C++", "LaTeX"]
+
+[technologies]
+experienced = ["Git", "Jupyter Notebooks", "Office365 (Word, Excel, PowerPoint)"]
+familiar = ["Docker", "Power BI"]

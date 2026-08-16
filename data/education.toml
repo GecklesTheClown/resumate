@@ -1,0 +1,19 @@
+[[entries]]
+degree = "Bachelor of Science, Example Major"
+institution = "Example University"
+start = "Feb 2018"
+end = "Dec 2021"
+details = [
+    "GPA: 6.5 / 7",
+    "Relevant coursework or honours notes go here",
+]
+
+[[entries]]
+degree = "Master of Science, Example Field"
+institution = "Example University"
+start = "Feb 2022"
+end = "Dec 2023"
+details = [
+    "Thesis: Example thesis title",
+    "Supervisors: Dr Example Person, Prof Another Person",
+]

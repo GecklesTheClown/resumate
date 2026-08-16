@@ -1,0 +1,17 @@
+[[entries]]
+title = "Example Open-Source Project"
+url = "https://github.com/example/example-project"
+date = "2024"
+bullets = [
+    "One or two sentences describing what the project does and the tools/techniques used.",
+]
+
+[[entries]]
+title = "Example Research or Coursework Project"
+organization = "Example University"
+date = "Jul 2023 -- Sep 2023"
+subtitle = "Descriptive subtitle for the project"
+supervisors = "Dr Example Supervisor"
+bullets = [
+    "Description of the project, methods used, and the outcome.",
+]

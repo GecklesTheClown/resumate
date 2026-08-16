@@ -1,0 +1,9 @@
+[[entries]]
+status = "In Preparation"
+authors = "Jordan Alex Rivers, ..., Co-Author Name"
+title = "Example Paper Title"
+venue = "Example Journal"
+year = "2026"
+bullets = [
+    "One sentence describing your specific contribution to the paper.",
+]

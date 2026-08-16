@@ -1,0 +1,50 @@
+# Central switchboard for assembling a resume out of data/*.toml.
+# Edit this file to tailor a resume to a specific role, then re-run
+# `uv run build.py`. Nothing in data/ needs to change for a normal
+# tailoring pass -- it's the whole point of keeping content and
+# presentation separate.
+
+[profile]
+variant = "default"   # see data/profile.toml for available variants
+
+[experience_bullets]
+# entry `key` -> which bullet variant to use (see data/experience.toml)
+current_role = "default"
+previous_role = "default"
+
+[references]
+show_phone = false   # referee mobile numbers are normally dropped on a sent CV
+
+[[sections]]
+name = "profile"
+
+[[sections]]
+name = "education"
+
+[[sections]]
+name = "experience"
+
+[[sections]]
+name = "languages_technologies"
+title = "Languages and Technologies"
+
+[[sections]]
+name = "projects"
+
+[[sections]]
+name = "honours_awards"
+title = "Honours and Awards"
+
+[[sections]]
+name = "service"
+title = "Service & Volunteering"
+
+[[sections]]
+name = "references"
+
+[[sections]]
+name = "teaching_history"
+title = "Teaching History"
+
+[[sections]]
+name = "publications"

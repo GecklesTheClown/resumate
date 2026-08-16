@@ -1,0 +1,31 @@
+# Each unit ("class") is a self-contained record: code, name, description,
+# and the year level it's taught at. The build renders one entry per unit,
+# ordered by year level descending (Masters first, then 3rd/2nd/1st year),
+# with the specific semesters taught listed underneath.
+#
+# `year` must be one of: "Masters", "3rd Year", "2nd Year", "1st Year"
+# (see YEAR_RANK in build.py).
+
+[[units]]
+code = "EX601"
+name = "Advanced Example Topics"
+year = "Masters"
+coordinator = "Prof. Example Coordinator"
+description = "Postgraduate-level treatment of the subject -- adjust to describe what was actually taught."
+semesters_taught = ["2026 S1"]
+
+[[units]]
+code = "EX201"
+name = "Intermediate Example Methods"
+year = "2nd Year"
+coordinator = "Dr. Example Coordinator"
+description = "Second-year unit description -- adjust to describe what was actually taught."
+semesters_taught = ["2025 S1", "2025 S2"]
+
+[[units]]
+code = "EX101"
+name = "Introduction to Example Subject"
+year = "1st Year"
+coordinator = "A/Prof. Example Coordinator"
+description = "Introductory unit description -- adjust to describe what was actually taught."
+semesters_taught = ["2024 S1", "2024 S2", "2025 S1"]
